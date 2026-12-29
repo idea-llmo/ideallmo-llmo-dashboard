@@ -11,7 +11,7 @@
 <style>
 :root{--ink:#1b1f2a;--ink2:#4a5262;--ink3:#8b93a3;--line:#e3e6ec;--bg:#f6f7f9;--blue:#0017c1;--card:#fff}
 *{box-sizing:border-box}
-body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,system-ui,-apple-system,sans-serif;
+body{margin:0;font-family:"Yu Gothic","游ゴシック",YuGothic,"Hiragino Sans","Hiragino Kaku Gothic ProN",Meiryo,system-ui,-apple-system,sans-serif;
      background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
 .wrap{max-width:900px;margin:0 auto;padding:56px 24px 80px}
 .eyebrow{font-size:11px;letter-spacing:.14em;color:var(--ink3);font-weight:700;margin-bottom:10px}
@@ -42,26 +42,26 @@ a.card:hover{box-shadow:0 8px 26px rgba(20,30,60,.10);transform:translateY(-2px)
   <h1>IDEA LLMO Dashboard<br><span class="sep">Monitoring / Strategy / 詳細レポート</span></h1>
   <p class="lead">
     株式会社IDEATECH の BtoB 特化 LLMO 支援サービス「IDEA LLMO」（<a href="https://ideatech.jp/service/idea-llmo/" style="color:inherit">ideatech.jp/service/idea-llmo/</a>）が、生成AI
-    （ChatGPT・Gemini・Copilot・Claude）にどう認識され、どう推薦されているかを可視化し、推薦されるための施策に落とすための自社ダッシュボードと詳細レポートです。
+    （ChatGPT・Gemini・Claude・Perplexity）にどう認識され、どう推薦されているかを可視化し、推薦されるための施策に落とすための自社ダッシュボードと詳細レポートです。
     データは Ahrefs Brand Radar「V2【Monitoring / Strategy】IDEATECH（IDEA LLMO）」（2026年10月20日にプロンプトを全面刷新。設計書「ペルソナ×AI認知マッピング v1」準拠）・応答ログの引用リンク・GA4・HubSpot・Search Console に基づきます。
   </p>
   <div class="grid">
-    <a class="card" href="./monitoring/">
+    <a class="card" href="../v4/monitoring/">
       <span class="num">MONITORING</span>
       <p class="ct">Dashboard / Monitoring</p>
       <p class="cd">「いま、どうなっているか」の定点観測。毎週（流入・CV）／毎月（推奨状況）更新します。</p>
       <ul class="cl">
-        <li>★ 更新サマリ（前月との差分／推奨状況の変遷：2026-10 は V2 基準線）</li>
+        <li>サマリ・推奨状況／★ 更新サマリ（前月との差分・推奨状況の変遷）</li>
         <li>① 基礎診断（20項目・ideatech.jp／評点定義）</li>
         <li>② 結果指標（IDEA LLMO 関連ページの流入／関連フォームの CV・営業除外）</li>
-        <li>③-1 指名10プロンプト × 4LLM（正確性の判定つき）</li>
-        <li>③-2・③-3 非指名40プロンプト × 4LLM × 6グループ比較（表A：社名が挙がる問い／表B：選定基準 K1〜K5）</li>
-        <li>③-4 LLMサイト引用状況／③-5 共起語マップ</li>
-        <li>④ サイテーション（IDEA LLMO／IDEATECH）／⑤ AI TOPICS</li>
+        <li>③-1 社名を出した10問（正しく説明されているかの判定つき）</li>
+        <li>③-2・③-3 名指ししない40問（6グループの比較と回答の全文）</li>
+        <li>③-4 出典の一覧／③-5 共起語マップ／③-6 選び方・失敗の質問／③-7 順位と定着／③-8 間違った説明の追跡／③-9 出典と掲載先</li>
+        <li>④ サイテーション（IDEA LLMO／IDEATECH）／用語・更新履歴</li>
       </ul>
       <div class="go">開く →</div>
     </a>
-    <a class="card" href="./strategy/">
+    <a class="card" href="../v4/strategy/">
       <span class="num">STRATEGY</span>
       <p class="ct">Dashboard / Strategy</p>
       <p class="cd">「どうすれば推薦されるか」のペルソナ別戦略。</p>
@@ -71,7 +71,7 @@ a.card:hover{box-shadow:0 8px 26px rgba(20,30,60,.10);transform:translateY(-2px)
         <li>③ ペルソナC：エンタープライズITサービス マーケ企画責任者 / 誰に何を語るかから再設計</li>
         <li>各ペルソナ：強みの言語化とRTB／LLMの推薦基準と推薦企業（K1〜K5）／AI認知マッピング（V2 初回計測で確定）</li>
         <li>④ 施策リスト60件（PR／ルールメイク・調査企画／コンテンツ・レポート企画〈コラム原案ジェネレータ12本〉／RTB強化・ボイラープレート改善／LP・サイト改善）</li>
-        <li>⑤ IDEAナレッジ（施策の振り返り／IDEAコンサルティング／施策実施スケジュール）</li>
+        <li>⑤ IDEAナレッジ（施策の振り返り／IDEAコンサルティング／施策実施スケジュール）／④-6 施策と結果</li>
       </ul>
       <div class="go">開く →</div>
     </a>
@@ -93,10 +93,10 @@ a.card:hover{box-shadow:0 8px 26px rgba(20,30,60,.10);transform:translateY(-2px)
     競合比較および戦略情報を含むため、URLとパスワードをご存じの方のみが閲覧できる状態です。同一ブラウザのセッション中は再入力なしで各ページを行き来できます。
   </div>
   <div class="meta">
-    <b>調査日</b>　2026-10-20（Ahrefs Brand Radar V2 応答取得）<br>
+    <b>調査日</b>　AIの回答 2026年12月（12/3〜12/19）／流入・問い合わせ 2026年12月28日まで／詳細レポートは2026年10月版<br>
     <b>競合</b>　応答本文から6グループで自動検出（LLMO・SEO支援会社／大手代理店・PR会社／調査会社・PR配信／BtoBマーケ支援／可視化ツール）<br>
     <b>更新</b>　毎週：GA4・HubSpot（流入・CV）／毎月：Ahrefs Brand Radar（推奨状況・引用・共起語）<br>
-    <b>注記</b>　計測対象は ChatGPT・Gemini・Copilot・Claude の4LLM。旧プロンプト（V1）との前月比較は行わず、2026年11月から V2 同士で比較
+    <b>注記</b>　計測対象は ChatGPT・Gemini・Claude・Perplexity（Copilot は2026年10月で計測を終了）。以前の版は <a href="./monitoring/">Monitoring</a>・<a href="./strategy/">Strategy</a> に残しています
   </div>
 </div>
 </body>
